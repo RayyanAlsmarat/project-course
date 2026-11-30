@@ -2,18 +2,13 @@
 project_outline: "[[00-project/01-project-outline]]"
 ---
 
-<!-- 5xl -->
+<!-- 3xl -->
 # Real-Time Procedural Terrain Generation and Level-of-Detail Management
 
 Author: Rayyan Alsmarat  
 Neptun: Y0J3P8  
 Supervisor: Péter NOVÁK  
 Project ID: 2026-NP-03
-
----
-
-<!-- 2xl -->
-[prmd.atom-forge.eu/docs](https://prmd.atom-forge.eu/docs)
 
 ---
 
@@ -44,7 +39,7 @@ The project is a technical demonstrator, not a complete open-world game.
 4. Move through the terrain.
 5. Load new chunks and remove distant ones.
 6. Observe terrain quality and performance.
-
+---
 ### User Journey 2: Compare LOD Approaches
 
 1. Select distance-based or screen-space-error LOD.
@@ -64,12 +59,12 @@ The project is a technical demonstrator, not a complete open-world game.
 - Game engine: Unity
 - Programming language: C#
 - Terrain representation: Heightmap converted into mesh geometry
-
+---
 **Procedural terrain generation:**
 - Use Perlin Noise combined with fractional Brownian motion (fBm).
 - Combine multiple noise octaves to create large and small terrain features.
 - Convert the generated heightmap into terrain meshes.
-
+---
 **LOD approaches:**
 - **Distance-based LOD:** detail is selected according to the camera's distance from each chunk.
 - **Screen-Space-Error LOD:** detail is selected according to the projected visual error on the screen.
@@ -100,7 +95,7 @@ Both approaches will use the same terrain and chunk system to ensure a fair comp
 - High-resolution heightmaps may increase memory and processing costs.
 - Chunk generation may cause delays during movement.
 - Screen-space-error calculations may be difficult to tune.
-
+---
 **Next steps:**
 - Set up the Unity project.
 - Create a basic Perlin Noise + fBm heightmap.
