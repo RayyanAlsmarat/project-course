@@ -15,7 +15,7 @@ Project ID: 2026-NP-03
 <!-- 2xl -->
 ## Specification summary
 
-Build a **real-time procedural terrain demonstrator** using Unity and C#.
+Build a **real-time procedural terrain demonstrator**.
 
 - Generate terrain using heightmaps.
 - Combine Perlin Noise with fBm to create natural-looking terrain.
