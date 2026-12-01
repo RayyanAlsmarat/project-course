@@ -70,7 +70,6 @@ Both approaches will use the same terrain and chunk system to ensure a fair comp
 5. **Testing and comparison** – Run repeatable tests and record performance results.
 6. **Evaluation** – Compare results, discuss trade-offs, and document limitations.
 
-**Measurements:** generation time, frame/CPU cost, memory use, geometry size, and chunk-loading latency.
 
 ---
 
