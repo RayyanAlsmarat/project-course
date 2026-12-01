@@ -13,7 +13,7 @@ Project ID: 2026-NP-03
 ---
 
 <!-- 2xl -->
-### Project Objective
+### Specification summary
 Develop a real-time procedural terrain demonstrator that generates terrain, manages it through independently controlled chunks, and dynamically adjusts geometric detail according to the viewer's position.
 
 ---
