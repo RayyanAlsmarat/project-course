@@ -37,9 +37,6 @@ Develop a real-time procedural terrain demonstrator that generates terrain, mana
 3. Record performance and geometry measurements.
 4. Repeat with the other approach.
 5. Compare the results.
-
-**Main requirements:** custom terrain generation, chunk management, both LOD approaches, smooth chunk transitions, and repeatable performance tests.
-
 ---
 
 <!-- 2xl -->
