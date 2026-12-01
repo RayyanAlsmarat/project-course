@@ -13,18 +13,8 @@ Project ID: 2026-NP-03
 ---
 
 <!-- 2xl -->
-## Specification summary
-
-Build a **real-time procedural terrain demonstrator**.
-
-- Generate terrain using heightmaps.
-- Combine Perlin Noise with fBm to create natural-looking terrain.
-- Divide terrain into manageable chunks.
-- Load, update, and remove chunks as the viewer moves.
-- Compare distance-based LOD and screen-space-error LOD.
-- Measure visual quality and performance.
-
-The project is a technical demonstrator, not a complete open-world game.
+### Project Objective
+Develop a real-time procedural terrain demonstrator that generates terrain, manages it through independently controlled chunks, and dynamically adjusts geometric detail according to the viewer's position.
 
 ---
 
